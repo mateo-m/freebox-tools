@@ -195,6 +195,6 @@ bun run build
 
 To release a version, set it in `package.json`, commit, and push the tag `v<version>`.
 
-## Licence
+## License
 
-UNLICENSED. You have no permission to use this code outside the projects of its owner.
+[MIT](LICENSE)

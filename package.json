@@ -2,7 +2,7 @@
   "name": "freebox-tools",
   "version": "0.1.0",
   "description": "Package a FreeboxOS app, and run it on a Freebox Player in developer mode",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": { "type": "git", "url": "git+ssh://git@github.com/mateo-m/freebox-tools.git" },
   "type": "module",
   "engines": { "bun": ">=1.4" },
