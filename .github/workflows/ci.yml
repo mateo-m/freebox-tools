@@ -1,8 +1,6 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
   pull_request:
   workflow_call:
 
@@ -41,5 +39,6 @@ jobs:
           ref: ${{ steps.lock.outputs.wiki }}
           path: .wiki
       - run: bun run wiki check
+      - run: bun run wiki eval
       - run: bun run build
       - run: bun pm pack

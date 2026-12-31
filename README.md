@@ -16,6 +16,8 @@ bunx freebox-tools pack clock
 
 ## Documentation
 
+<!-- code: none -->
+
 Start with [Getting started](https://github.com/mateo-m/freebox-tools/wiki/Getting-started). The rest is in the [wiki](https://github.com/mateo-m/freebox-tools/wiki): [the commands](https://github.com/mateo-m/freebox-tools/wiki/Commands), [the library](https://github.com/mateo-m/freebox-tools/wiki/Library), [what a Freebox Player can do](https://github.com/mateo-m/freebox-tools/wiki/The-Player), and [the limits](https://github.com/mateo-m/freebox-tools/wiki/Limits).
 
 Free does not make or endorse this project.
