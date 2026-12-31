@@ -2,7 +2,7 @@
 
 Package a FreeboxOS app as a `.fbxqml` file, and run it on a Freebox Player in developer mode. It is a command and a typed TypeScript library with no runtime dependency.
 
-[What a Freebox Player can do](docs/player.md) lists the facts to know before you write an app.
+[What a Freebox Player can do](https://github.com/mateo-m/freebox-tools/wiki/The-Player) lists the facts to know before you write an app.
 
 ## Requirements
 
@@ -136,7 +136,7 @@ Each function throws an `Error` with a readable message when it fails. None of t
 
 Checks the app and makes its package in memory. It writes no file.
 
-| Field | Type | Meaning |
+| Result | Type | Meaning |
 | --- | --- | --- |
 | `bytes` | `Uint8Array` | The package |
 | `fileName` | `string` | `<name>-<version>.fbxqml`. Characters that a file name cannot have become `-` |
@@ -170,7 +170,7 @@ Serves the app on your computer, asks the Player to open its `main` entry point,
 
 ### `serveApp(app: AppSource, { hostname, port }): AppServer`
 
-Serves an app over HTTP without a Player, for example for tests in Qt on your computer. `AppServer` has the `url` of the server and a function `stop(): Promise<void>`. With a folder, each answer tells the client to keep no copy.
+Serves an app over HTTP without a Player, for example for tests in Qt on your computer. `hostname` is the address on which the server listens, and `port` is its port, where 0 is any free port. `AppServer` has the `url` of the server and a function `stop(): Promise<void>`. With a folder, each answer with a file tells the client to keep no copy.
 
 ### `findQtTool(name: "qml" | "qmltestrunner"): string`
 
@@ -194,6 +194,14 @@ bun run build
 ```
 
 To release a version, set it in `package.json`, commit, and push the tag `v<version>`.
+
+## Documentation
+
+The [wiki](https://github.com/mateo-m/freebox-tools/wiki) has the rest of the documentation, and [wiki-check](https://github.com/mateo-m/wiki-check) keeps it equal to the code. Clone the wiki into `.wiki`, change the code and the pages together, then run:
+
+```sh
+bun run wiki eval
+```
 
 ## License
 

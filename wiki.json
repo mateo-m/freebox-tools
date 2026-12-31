@@ -1,0 +1,39 @@
+{
+  "pages": {
+    "README": [
+      "src/*",
+      "package.json",
+      ".github/workflows/release.yml"
+    ],
+    "Home": [
+      "README.md"
+    ],
+    "The-Player": [
+      "src/find-player.ts",
+      "src/run.ts",
+      "src/pack.ts",
+      "src/tar.ts"
+    ]
+  },
+  "code": [
+    "src/*"
+  ],
+  "surface": [
+    {
+      "exports": "src/index.ts"
+    },
+    {
+      "command": [
+        "bun",
+        "src/cli.ts",
+        "--help"
+      ],
+      "title": "Commands"
+    }
+  ],
+  "qml": {
+    "header": "import QtQuick 2.15",
+    "folders": {},
+    "standIns": "test/stand-ins"
+  }
+}
