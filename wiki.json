@@ -2,17 +2,33 @@
   "pages": {
     "README": [
       "src/*",
-      "package.json",
-      ".github/workflows/release.yml"
+      "package.json"
     ],
     "Home": [
-      "README.md"
+      "src/index.ts"
+    ],
+    "Getting-started": [
+      "src/*",
+      "package.json"
+    ],
+    "Commands": [
+      "src/*"
+    ],
+    "Library": [
+      "src/*"
     ],
     "The-Player": [
       "src/find-player.ts",
       "src/run.ts",
       "src/pack.ts",
       "src/tar.ts"
+    ],
+    "Limits": [
+      "src/*"
+    ],
+    "Development": [
+      "package.json",
+      ".github/workflows/*"
     ]
   },
   "code": [

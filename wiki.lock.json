@@ -1,8 +1,13 @@
 {
-  "wiki": "3ee151e1cad917efec3fa5c66ec23f9caec92306",
+  "wiki": "d7cac02e27bd1201f221225fcf2cbcad7f9986f4",
   "pages": {
-    "Home": "df1007d0a452dd6a86fa2d9b",
-    "README": "dfea28f3cf55a663a1cca800",
+    "Commands": "f96dac8bb6856bb076171e4b",
+    "Development": "cd1ce086739f4d83e7b83923",
+    "Getting-started": "6812bf698cb3af2d494685a3",
+    "Home": "35e4efc07ca3765a3d4417e4",
+    "Library": "ce7bd102ddd2ba6f6381aab1",
+    "Limits": "9b009895fdeec3bc24adee67",
+    "README": "1881cf3b6de6ba04ddeec89f",
     "The-Player": "9718963362af932a25bdab94"
   }
 }
