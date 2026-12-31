@@ -51,5 +51,11 @@
     "header": "import QtQuick 2.15",
     "folders": {},
     "standIns": "test/stand-ins"
-  }
+  },
+  "external": ["next", "localhost", "The-Player/*"],
+  "facts": [
+    {"page": "Library", "says": "throws after 5 seconds", "file": "src/find-player.ts", "code": "askForPlayer(MDNS, 5000)"},
+    {"page": "Library", "says": "The default is 8234", "file": "src/run.ts", "code": "port = 8234"},
+    {"page": "Commands", "says": "more than 100 characters", "file": "src/tar.ts", "code": "MAX_NAME = 100"}
+  ]
 }
