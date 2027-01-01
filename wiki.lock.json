@@ -6,76 +6,76 @@
   ".github/workflows/wiki.yml": "3b5dc15c7c0b",
   "LICENSE": "",
   "package.json": "33badd3332e8",
-  "src/cli.ts": "10e2f440f8ea",
-  "src/find-player.ts": "58c7673699cb",
+  "src/cli.ts": "c3db1f1a1f12",
+  "src/find-player.ts": "4e9745505930",
   "src/index.ts": "78192ea6dc6b",
-  "src/manifest.ts": "2b5743834cca",
-  "src/pack.ts": "2d84fcfdc6a5",
-  "src/qt.ts": "008592fb24c9",
-  "src/run.ts": "0cc6b0d895a3",
-  "src/serve.ts": "487a016a3c62",
-  "src/tar.ts": "ba4a06318a8c",
+  "src/manifest.ts": "ee5c5dde2d03",
+  "src/pack.ts": "f1e1dea180ee",
+  "src/qt.ts": "491165f58b0a",
+  "src/run.ts": "95859822948c",
+  "src/serve.ts": "a7c16a2ac358",
+  "src/tar.ts": "d53e990b1aab",
   "wiki.json": "f338938b4dbb"
  },
  "sections": {
   "Commands#commands": {
    "text": "f055df889a69",
    "code": {
-    "src/cli.ts": "08542a58c493",
-    "src/cli.ts#USAGE": "6b481fd852a5",
-    "src/cli.ts#[command, ...args]": "24a2531d6b33"
+    "src/cli.ts": "8de2b3d3f143",
+    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/cli.ts#[command, ...args]": "b8b357ed00a1"
    }
   },
   "Commands#equal-bytes": {
    "text": "7380eb45489c",
    "code": {
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/pack.ts#AppPackage": "16340f801f2d",
-    "src/pack.ts#GZIP_SYSTEM_BYTE": "a9d6d0d5a1ce",
-    "src/pack.ts#pack": "10193e08fcdb",
-    "src/tar.ts#BLOCK": "a2cbade595ea",
-    "src/tar.ts#MAX_NAME": "079fa061e392",
-    "src/tar.ts#RECORD": "23cb0481038e",
-    "src/tar.ts#createHeader": "da2c9f5c1fc5",
-    "src/tar.ts#createPadding": "d8c5cba201a2",
-    "src/tar.ts#createTar": "8a52fa3f5bd3"
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#AppPackage": "249fe5a67694",
+    "src/pack.ts#GZIP_SYSTEM_BYTE": "946bce0d54db",
+    "src/pack.ts#pack": "963330e3dc52",
+    "src/tar.ts#BLOCK": "928cf973fe59",
+    "src/tar.ts#MAX_NAME": "4dcc90d6e5e0",
+    "src/tar.ts#RECORD": "073776ac7c18",
+    "src/tar.ts#createHeader": "24afffe38dcb",
+    "src/tar.ts#createPadding": "6d12ae6076b3",
+    "src/tar.ts#createTar": "075713814e44"
    }
   },
   "Commands#freebox-tools-pack-app-folder---out-file": {
    "text": "ef9507105464",
    "code": {
-    "src/cli.ts": "08542a58c493",
-    "src/cli.ts#USAGE": "6b481fd852a5",
-    "src/cli.ts#readFolder": "b2fd5bfd90f0",
-    "src/cli.ts#runPack": "fd83ec2eb64b",
+    "src/cli.ts": "8de2b3d3f143",
+    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/cli.ts#readFolder": "4529be7ee2c6",
+    "src/cli.ts#runPack": "32c42be1eb6a",
     "src/index.ts#Manifest": "7a93ae8db5df",
-    "src/manifest.ts#Manifest": "1a625d40f302"
+    "src/manifest.ts#Manifest": "7e32bd59c88e"
    }
   },
   "Commands#freebox-tools-run-app-folder---player-address---port-port": {
    "text": "3a7b8cfe4d97",
    "code": {
-    "src/cli.ts": "08542a58c493",
-    "src/cli.ts#USAGE": "6b481fd852a5",
-    "src/cli.ts#readFolder": "b2fd5bfd90f0",
-    "src/cli.ts#runOnPlayer": "4cdd26a14369",
-    "src/find-player.ts#DEVEL_SERVICE": "155b9b1f5764",
-    "src/find-player.ts#MDNS": "18b2e150afb2",
-    "src/find-player.ts#askForPlayer": "f29505d71a30",
-    "src/find-player.ts#createQuestion": "ff3ea48c544b",
-    "src/find-player.ts#findPlayer": "2ea298a50c94",
-    "src/find-player.ts#isDevelAnswer": "9f201b3a9fc6",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/run.ts#LogPorts": "ba85f203f46e",
-    "src/run.ts#openApp": "f72633fc38eb",
-    "src/run.ts#openLog": "ac6223c42b6c",
-    "src/run.ts#parseReply": "9fa2f690f7a2",
-    "src/run.ts#readHostname": "5c030d0419f0",
-    "src/run.ts#runApp": "fa218dfe505f"
+    "src/cli.ts": "8de2b3d3f143",
+    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/cli.ts#readFolder": "4529be7ee2c6",
+    "src/cli.ts#runOnPlayer": "1a7e3e953b74",
+    "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
+    "src/find-player.ts#MDNS": "68f339084620",
+    "src/find-player.ts#askForPlayer": "73c3d579499d",
+    "src/find-player.ts#createQuestion": "110527f3d3cd",
+    "src/find-player.ts#findPlayer": "eb41b8826c3f",
+    "src/find-player.ts#isDevelAnswer": "9d9a882f94e5",
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/run.ts#LogPorts": "5541f8405443",
+    "src/run.ts#openApp": "2b2d448a59d9",
+    "src/run.ts#openLog": "6e952c81e4ac",
+    "src/run.ts#parseReply": "dac43a87ddbc",
+    "src/run.ts#readHostname": "a09fac892033",
+    "src/run.ts#runApp": "ad30909ee152"
    }
   },
   "Commands#package-rules": {
@@ -84,18 +84,18 @@
     "src/index.ts#Manifest": "7a93ae8db5df",
     "src/index.ts#pack": "33f6dd0c0fc1",
     "src/index.ts#runApp": "ae69d605b690",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/pack.ts#pack": "10193e08fcdb",
-    "src/run.ts#LogPorts": "ba85f203f46e",
-    "src/run.ts#openApp": "f72633fc38eb",
-    "src/run.ts#openLog": "ac6223c42b6c",
-    "src/run.ts#parseReply": "9fa2f690f7a2",
-    "src/run.ts#readHostname": "5c030d0419f0",
-    "src/run.ts#runApp": "fa218dfe505f",
-    "src/tar.ts#MAX_NAME": "079fa061e392",
-    "src/tar.ts#createHeader": "da2c9f5c1fc5"
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#pack": "963330e3dc52",
+    "src/run.ts#LogPorts": "5541f8405443",
+    "src/run.ts#openApp": "2b2d448a59d9",
+    "src/run.ts#openLog": "6e952c81e4ac",
+    "src/run.ts#parseReply": "dac43a87ddbc",
+    "src/run.ts#readHostname": "a09fac892033",
+    "src/run.ts#runApp": "ad30909ee152",
+    "src/tar.ts#MAX_NAME": "4dcc90d6e5e0",
+    "src/tar.ts#createHeader": "24afffe38dcb"
    }
   },
   "Development": {
@@ -129,7 +129,7 @@
     "package.json#type": "3bb8ad4c4ccb",
     "package.json#version": "",
     "src/index.ts#Manifest": "7a93ae8db5df",
-    "src/manifest.ts#Manifest": "1a625d40f302"
+    "src/manifest.ts#Manifest": "7e32bd59c88e"
    }
   },
   "Development#this-wiki": {
@@ -148,14 +148,14 @@
   "Getting-started#example": {
    "text": "40b024e67c51",
    "code": {
-    "src/cli.ts": "08542a58c493",
-    "src/cli.ts#USAGE": "6b481fd852a5",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/run.ts#LogPorts": "ba85f203f46e",
-    "src/run.ts#openApp": "f72633fc38eb",
-    "src/run.ts#parseReply": "9fa2f690f7a2"
+    "src/cli.ts": "8de2b3d3f143",
+    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/run.ts#LogPorts": "5541f8405443",
+    "src/run.ts#openApp": "2b2d448a59d9",
+    "src/run.ts#parseReply": "dac43a87ddbc"
    }
   },
   "Getting-started#install": {
@@ -169,53 +169,53 @@
    "text": "4fea4b6397a6",
    "code": {
     "package.json#engines.bun": "5cc2103f6322",
-    "src/cli.ts#readFolder": "b2fd5bfd90f0",
-    "src/cli.ts#runOnPlayer": "4cdd26a14369"
+    "src/cli.ts#readFolder": "4529be7ee2c6",
+    "src/cli.ts#runOnPlayer": "1a7e3e953b74"
    }
   },
   "Home": {
    "text": "9d9d5fa48d5d",
    "code": {
     "src/index.ts#pack": "33f6dd0c0fc1",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/pack.ts#pack": "10193e08fcdb"
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#pack": "963330e3dc52"
    }
   },
   "Library": {
    "text": "26fa96390d4b",
    "code": {
-    "src/find-player.ts#DEVEL_SERVICE": "155b9b1f5764",
-    "src/find-player.ts#MDNS": "18b2e150afb2",
-    "src/find-player.ts#askForPlayer": "f29505d71a30",
-    "src/find-player.ts#createQuestion": "ff3ea48c544b",
-    "src/find-player.ts#findPlayer": "2ea298a50c94",
-    "src/find-player.ts#isDevelAnswer": "9f201b3a9fc6",
+    "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
+    "src/find-player.ts#MDNS": "68f339084620",
+    "src/find-player.ts#askForPlayer": "73c3d579499d",
+    "src/find-player.ts#createQuestion": "110527f3d3cd",
+    "src/find-player.ts#findPlayer": "eb41b8826c3f",
+    "src/find-player.ts#isDevelAnswer": "9d9a882f94e5",
     "src/index.ts#findPlayer": "b83f5461d290",
     "src/index.ts#pack": "33f6dd0c0fc1",
     "src/index.ts#runApp": "ae69d605b690",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/pack.ts#pack": "10193e08fcdb",
-    "src/run.ts#LogPorts": "ba85f203f46e",
-    "src/run.ts#openApp": "f72633fc38eb",
-    "src/run.ts#openLog": "ac6223c42b6c",
-    "src/run.ts#parseReply": "9fa2f690f7a2",
-    "src/run.ts#readHostname": "5c030d0419f0",
-    "src/run.ts#runApp": "fa218dfe505f"
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#pack": "963330e3dc52",
+    "src/run.ts#LogPorts": "5541f8405443",
+    "src/run.ts#openApp": "2b2d448a59d9",
+    "src/run.ts#openLog": "6e952c81e4ac",
+    "src/run.ts#parseReply": "dac43a87ddbc",
+    "src/run.ts#readHostname": "a09fac892033",
+    "src/run.ts#runApp": "ad30909ee152"
    }
   },
   "Library#findplayer": {
    "text": "2405c1629c97",
    "code": {
-    "src/find-player.ts#DEVEL_SERVICE": "155b9b1f5764",
-    "src/find-player.ts#MDNS": "18b2e150afb2",
-    "src/find-player.ts#askForPlayer": "f29505d71a30",
-    "src/find-player.ts#createQuestion": "ff3ea48c544b",
-    "src/find-player.ts#findPlayer": "2ea298a50c94",
-    "src/find-player.ts#isDevelAnswer": "9f201b3a9fc6",
+    "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
+    "src/find-player.ts#MDNS": "68f339084620",
+    "src/find-player.ts#askForPlayer": "73c3d579499d",
+    "src/find-player.ts#createQuestion": "110527f3d3cd",
+    "src/find-player.ts#findPlayer": "eb41b8826c3f",
+    "src/find-player.ts#isDevelAnswer": "9d9a882f94e5",
     "src/index.ts#findPlayer": "b83f5461d290"
    }
   },
@@ -223,16 +223,16 @@
    "text": "fa85d061cfb4",
    "code": {
     "src/index.ts#findQtTool": "ff1a86b8ead6",
-    "src/qt.ts#QT_FOLDERS": "127791f07983",
-    "src/qt.ts#findQtTool": "bfab288b6830"
+    "src/qt.ts#QT_FOLDERS": "6b8141334c03",
+    "src/qt.ts#findQtTool": "42dbc133c68a"
    }
   },
   "Library#getlocaladdress": {
    "text": "7a75231e3b1a",
    "code": {
     "src/index.ts#getLocalAddress": "22a22cfe903a",
-    "src/run.ts#getLocalAddress": "5e0c0fb81d96",
-    "src/run.ts#readHostname": "5c030d0419f0"
+    "src/run.ts#getLocalAddress": "378f1dff625b",
+    "src/run.ts#readHostname": "a09fac892033"
    }
   },
   "Library#pack": {
@@ -241,12 +241,12 @@
     "src/index.ts#AppPackage": "da7bbeee9549",
     "src/index.ts#Manifest": "7a93ae8db5df",
     "src/index.ts#pack": "33f6dd0c0fc1",
-    "src/manifest.ts#Manifest": "1a625d40f302",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/pack.ts#AppPackage": "16340f801f2d",
-    "src/pack.ts#pack": "10193e08fcdb"
+    "src/manifest.ts#Manifest": "7e32bd59c88e",
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#AppPackage": "249fe5a67694",
+    "src/pack.ts#pack": "963330e3dc52"
    }
   },
   "Library#runapp": {
@@ -255,17 +255,17 @@
     "src/index.ts#AppRun": "66a0fdbab175",
     "src/index.ts#AppSource": "0f54b09651d1",
     "src/index.ts#runApp": "ae69d605b690",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/run.ts#AppRun": "f23d3636cf18",
-    "src/run.ts#LogPorts": "ba85f203f46e",
-    "src/run.ts#openApp": "f72633fc38eb",
-    "src/run.ts#openLog": "ac6223c42b6c",
-    "src/run.ts#parseReply": "9fa2f690f7a2",
-    "src/run.ts#readHostname": "5c030d0419f0",
-    "src/run.ts#runApp": "fa218dfe505f",
-    "src/serve.ts#AppSource": "099a9007f93b"
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/run.ts#AppRun": "03dd45254c6d",
+    "src/run.ts#LogPorts": "5541f8405443",
+    "src/run.ts#openApp": "2b2d448a59d9",
+    "src/run.ts#openLog": "6e952c81e4ac",
+    "src/run.ts#parseReply": "dac43a87ddbc",
+    "src/run.ts#readHostname": "a09fac892033",
+    "src/run.ts#runApp": "ad30909ee152",
+    "src/serve.ts#AppSource": "59fb2e55fc1f"
    }
   },
   "Library#serveapp": {
@@ -273,22 +273,22 @@
    "code": {
     "src/index.ts#AppServer": "b908e22cc15e",
     "src/index.ts#serveApp": "31a57c49d5c2",
-    "src/serve.ts#AppServer": "595891ec332e",
-    "src/serve.ts#createFolderReader": "efd9f5f6f001",
-    "src/serve.ts#serveApp": "93adf288620f"
+    "src/serve.ts#AppServer": "b856101dc459",
+    "src/serve.ts#createFolderReader": "6c9d618f02ce",
+    "src/serve.ts#serveApp": "43a26b44b6a2"
    }
   },
   "Limits": {
    "text": "87ac7d0b9830",
    "code": {
-    "src/cli.ts": "08542a58c493",
-    "src/cli.ts#USAGE": "6b481fd852a5",
-    "src/find-player.ts#DEVEL_SERVICE": "155b9b1f5764",
-    "src/find-player.ts#MDNS": "18b2e150afb2",
-    "src/find-player.ts#askForPlayer": "f29505d71a30",
-    "src/find-player.ts#createQuestion": "ff3ea48c544b",
-    "src/find-player.ts#findPlayer": "2ea298a50c94",
-    "src/find-player.ts#isDevelAnswer": "9f201b3a9fc6",
+    "src/cli.ts": "8de2b3d3f143",
+    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
+    "src/find-player.ts#MDNS": "68f339084620",
+    "src/find-player.ts#askForPlayer": "73c3d579499d",
+    "src/find-player.ts#createQuestion": "110527f3d3cd",
+    "src/find-player.ts#findPlayer": "eb41b8826c3f",
+    "src/find-player.ts#isDevelAnswer": "9d9a882f94e5",
     "src/index.ts#findPlayer": "b83f5461d290"
    }
   },
@@ -299,12 +299,12 @@
   "README#freebox-tools": {
    "text": "fec1375d4660",
    "code": {
-    "src/cli.ts": "08542a58c493",
-    "src/cli.ts#USAGE": "6b481fd852a5",
-    "src/manifest.ts#isRecord": "bc4b8c367564",
-    "src/manifest.ts#parseManifest": "e692a49ba5e3",
-    "src/manifest.ts#readApp": "5af7ce67233d",
-    "src/pack.ts#pack": "10193e08fcdb"
+    "src/cli.ts": "8de2b3d3f143",
+    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/manifest.ts#isRecord": "c75b195446da",
+    "src/manifest.ts#parseManifest": "064501939f13",
+    "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#pack": "963330e3dc52"
    }
   },
   "README#license": {
