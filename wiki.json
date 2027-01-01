@@ -15,8 +15,6 @@
   "ignore": [
     "test",
     "vendor",
-    "tsconfig.json",
-    "tsconfig.build.json",
     "package.json#devDependencies"
   ],
   "internal": [],

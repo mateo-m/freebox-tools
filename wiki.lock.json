@@ -1,5 +1,5 @@
 {
- "wiki": "5d04111d31b49b968192119952c7ef924cb91986",
+ "wiki": "5c7aa627fd2153d18498bd34e9839d81e3e3278a",
  "files": {
   ".github/workflows/ci.yml": "ee80cf35a883",
   ".github/workflows/release.yml": "4354b1f971d9",
@@ -15,7 +15,9 @@
   "src/run.ts": "95859822948c",
   "src/serve.ts": "a7c16a2ac358",
   "src/tar.ts": "d53e990b1aab",
-  "wiki.json": "f338938b4dbb"
+  "tsconfig.build.json": "eab9b7685508",
+  "tsconfig.json": "795501b0eb8e",
+  "wiki.json": "e12987912640"
  },
  "sections": {
   "Commands#commands": {
@@ -29,6 +31,8 @@
   "Commands#equal-bytes": {
    "text": "7380eb45489c",
    "code": {
+    ".github/workflows/ci.yml#jobs.check": "37d37220c548",
+    ".github/workflows/release.yml#jobs.release": "7af0e2b33f3d",
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
@@ -87,6 +91,7 @@
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#GZIP_SYSTEM_BYTE": "946bce0d54db",
     "src/pack.ts#pack": "963330e3dc52",
     "src/run.ts#LogPorts": "5541f8405443",
     "src/run.ts#openApp": "2b2d448a59d9",
@@ -95,11 +100,12 @@
     "src/run.ts#readHostname": "a09fac892033",
     "src/run.ts#runApp": "ad30909ee152",
     "src/tar.ts#MAX_NAME": "4dcc90d6e5e0",
-    "src/tar.ts#createHeader": "24afffe38dcb"
+    "src/tar.ts#createHeader": "24afffe38dcb",
+    "src/tar.ts#createTar": "075713814e44"
    }
   },
   "Development": {
-   "text": "8ab8f03d1ef3",
+   "text": "5868c5f859a5",
    "code": {
     ".github/workflows/ci.yml#concurrency.cancel-in-progress": "5b6dfd7bd4d1",
     ".github/workflows/ci.yml#concurrency.group": "ffcef49673b8",
@@ -129,7 +135,25 @@
     "package.json#type": "3bb8ad4c4ccb",
     "package.json#version": "",
     "src/index.ts#Manifest": "7a93ae8db5df",
-    "src/manifest.ts#Manifest": "7e32bd59c88e"
+    "src/manifest.ts#Manifest": "7e32bd59c88e",
+    "tsconfig.build.json#compilerOptions.declaration": "3582cf34f391",
+    "tsconfig.build.json#compilerOptions.outDir": "861a005ad77a",
+    "tsconfig.build.json#compilerOptions.rootDir": "f2de1ebc01dc",
+    "tsconfig.build.json#extends": "fb31f49a3603",
+    "tsconfig.build.json#include": "1bd4b4f9563e",
+    "tsconfig.json#compilerOptions.exactOptionalPropertyTypes": "8bb58f3b02e2",
+    "tsconfig.json#compilerOptions.isolatedModules": "70b4e39b7028",
+    "tsconfig.json#compilerOptions.lib": "d99a131ccdd2",
+    "tsconfig.json#compilerOptions.module": "2c14cd6c0d90",
+    "tsconfig.json#compilerOptions.moduleDetection": "1b0a875146ec",
+    "tsconfig.json#compilerOptions.noUncheckedIndexedAccess": "05f8a30ccdc2",
+    "tsconfig.json#compilerOptions.noUnusedLocals": "7d09a89d3b41",
+    "tsconfig.json#compilerOptions.noUnusedParameters": "029771b44fd9",
+    "tsconfig.json#compilerOptions.strict": "481e8c68bd04",
+    "tsconfig.json#compilerOptions.target": "8fb1502fcfb2",
+    "tsconfig.json#compilerOptions.types": "90435c0ba273",
+    "tsconfig.json#compilerOptions.verbatimModuleSyntax": "55b95426cae5",
+    "tsconfig.json#include": "91526a36013d"
    }
   },
   "Development#this-wiki": {
@@ -180,7 +204,9 @@
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
-    "src/pack.ts#pack": "963330e3dc52"
+    "src/pack.ts#GZIP_SYSTEM_BYTE": "946bce0d54db",
+    "src/pack.ts#pack": "963330e3dc52",
+    "src/tar.ts#createTar": "075713814e44"
    }
   },
   "Library": {
@@ -198,13 +224,15 @@
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
+    "src/pack.ts#GZIP_SYSTEM_BYTE": "946bce0d54db",
     "src/pack.ts#pack": "963330e3dc52",
     "src/run.ts#LogPorts": "5541f8405443",
     "src/run.ts#openApp": "2b2d448a59d9",
     "src/run.ts#openLog": "6e952c81e4ac",
     "src/run.ts#parseReply": "dac43a87ddbc",
     "src/run.ts#readHostname": "a09fac892033",
-    "src/run.ts#runApp": "ad30909ee152"
+    "src/run.ts#runApp": "ad30909ee152",
+    "src/tar.ts#createTar": "075713814e44"
    }
   },
   "Library#findplayer": {
@@ -246,7 +274,9 @@
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
     "src/pack.ts#AppPackage": "249fe5a67694",
-    "src/pack.ts#pack": "963330e3dc52"
+    "src/pack.ts#GZIP_SYSTEM_BYTE": "946bce0d54db",
+    "src/pack.ts#pack": "963330e3dc52",
+    "src/tar.ts#createTar": "075713814e44"
    }
   },
   "Library#runapp": {
