@@ -52,6 +52,7 @@
    "code": {
     "src/cli.ts": "08542a58c493",
     "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#[command, ...args]": "24a2531d6b33",
     "src/cli.ts#readFolder": "b2fd5bfd90f0",
     "src/cli.ts#runPack": "73a48a55e85c",
     "src/index.ts#Manifest": "7a93ae8db5df",
@@ -63,6 +64,7 @@
    "code": {
     "src/cli.ts": "08542a58c493",
     "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#[command, ...args]": "24a2531d6b33",
     "src/cli.ts#readFolder": "b2fd5bfd90f0",
     "src/cli.ts#runOnPlayer": "60fa2314516f",
     "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
@@ -174,6 +176,7 @@
    "code": {
     "src/cli.ts": "08542a58c493",
     "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#[command, ...args]": "24a2531d6b33",
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
@@ -313,6 +316,7 @@
    "code": {
     "src/cli.ts": "08542a58c493",
     "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#[command, ...args]": "24a2531d6b33",
     "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
     "src/find-player.ts#MDNS": "68f339084620",
     "src/find-player.ts#askForPlayer": "73c3d579499d",
@@ -331,6 +335,7 @@
    "code": {
     "src/cli.ts": "08542a58c493",
     "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#[command, ...args]": "24a2531d6b33",
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
