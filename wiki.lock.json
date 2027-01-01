@@ -6,7 +6,7 @@
   ".github/workflows/wiki.yml": "3b5dc15c7c0b",
   "LICENSE": "",
   "package.json": "33badd3332e8",
-  "src/cli.ts": "c3db1f1a1f12",
+  "src/cli.ts": "7fa5fc0af500",
   "src/find-player.ts": "4e9745505930",
   "src/index.ts": "78192ea6dc6b",
   "src/manifest.ts": "ee5c5dde2d03",
@@ -21,9 +21,9 @@
   "Commands#commands": {
    "text": "f055df889a69",
    "code": {
-    "src/cli.ts": "8de2b3d3f143",
-    "src/cli.ts#USAGE": "4a3a023ea8ae",
-    "src/cli.ts#[command, ...args]": "b8b357ed00a1"
+    "src/cli.ts": "08542a58c493",
+    "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#[command, ...args]": "24a2531d6b33"
    }
   },
   "Commands#equal-bytes": {
@@ -46,10 +46,10 @@
   "Commands#freebox-tools-pack-app-folder---out-file": {
    "text": "ef9507105464",
    "code": {
-    "src/cli.ts": "8de2b3d3f143",
-    "src/cli.ts#USAGE": "4a3a023ea8ae",
-    "src/cli.ts#readFolder": "4529be7ee2c6",
-    "src/cli.ts#runPack": "32c42be1eb6a",
+    "src/cli.ts": "08542a58c493",
+    "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#readFolder": "b2fd5bfd90f0",
+    "src/cli.ts#runPack": "73a48a55e85c",
     "src/index.ts#Manifest": "7a93ae8db5df",
     "src/manifest.ts#Manifest": "7e32bd59c88e"
    }
@@ -57,10 +57,10 @@
   "Commands#freebox-tools-run-app-folder---player-address---port-port": {
    "text": "3a7b8cfe4d97",
    "code": {
-    "src/cli.ts": "8de2b3d3f143",
-    "src/cli.ts#USAGE": "4a3a023ea8ae",
-    "src/cli.ts#readFolder": "4529be7ee2c6",
-    "src/cli.ts#runOnPlayer": "1a7e3e953b74",
+    "src/cli.ts": "08542a58c493",
+    "src/cli.ts#USAGE": "6b481fd852a5",
+    "src/cli.ts#readFolder": "b2fd5bfd90f0",
+    "src/cli.ts#runOnPlayer": "60fa2314516f",
     "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
     "src/find-player.ts#MDNS": "68f339084620",
     "src/find-player.ts#askForPlayer": "73c3d579499d",
@@ -148,8 +148,8 @@
   "Getting-started#example": {
    "text": "40b024e67c51",
    "code": {
-    "src/cli.ts": "8de2b3d3f143",
-    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/cli.ts": "08542a58c493",
+    "src/cli.ts#USAGE": "6b481fd852a5",
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
@@ -169,8 +169,8 @@
    "text": "4fea4b6397a6",
    "code": {
     "package.json#engines.bun": "5cc2103f6322",
-    "src/cli.ts#readFolder": "4529be7ee2c6",
-    "src/cli.ts#runOnPlayer": "1a7e3e953b74"
+    "src/cli.ts#readFolder": "b2fd5bfd90f0",
+    "src/cli.ts#runOnPlayer": "60fa2314516f"
    }
   },
   "Home": {
@@ -281,8 +281,8 @@
   "Limits": {
    "text": "87ac7d0b9830",
    "code": {
-    "src/cli.ts": "8de2b3d3f143",
-    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/cli.ts": "08542a58c493",
+    "src/cli.ts#USAGE": "6b481fd852a5",
     "src/find-player.ts#DEVEL_SERVICE": "9a0c81de2211",
     "src/find-player.ts#MDNS": "68f339084620",
     "src/find-player.ts#askForPlayer": "73c3d579499d",
@@ -299,8 +299,8 @@
   "README#freebox-tools": {
    "text": "fec1375d4660",
    "code": {
-    "src/cli.ts": "8de2b3d3f143",
-    "src/cli.ts#USAGE": "4a3a023ea8ae",
+    "src/cli.ts": "08542a58c493",
+    "src/cli.ts#USAGE": "6b481fd852a5",
     "src/manifest.ts#isRecord": "c75b195446da",
     "src/manifest.ts#parseManifest": "064501939f13",
     "src/manifest.ts#readApp": "7010a90ac0b3",
